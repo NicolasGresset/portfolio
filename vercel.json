@@ -1,10 +1,10 @@
 {
     "cleanUrls": true,
     "redirects": [
-        { "source": "/rendez-vous", "destination": "https://rendez-vous.gresset-bourgeois.fr/", "permanent": true },
-        { "source": "/rendez-vous.html", "destination": "https://rendez-vous.gresset-bourgeois.fr/", "permanent": true },
-        { "source": "/location", "destination": "https://rendez-vous.gresset-bourgeois.fr/", "permanent": true },
-        { "source": "/location.html", "destination": "https://rendez-vous.gresset-bourgeois.fr/", "permanent": true }
+        { "source": "/rendez-vous", "destination": "https://onsevoitou.fr/", "permanent": true },
+        { "source": "/rendez-vous.html", "destination": "https://onsevoitou.fr/", "permanent": true },
+        { "source": "/location", "destination": "https://onsevoitou.fr/", "permanent": true },
+        { "source": "/location.html", "destination": "https://onsevoitou.fr/", "permanent": true }
     ],
     "headers": [
         {

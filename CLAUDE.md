@@ -45,7 +45,7 @@ This file is excluded from the deployment (`.vercelignore`) but versioned on Git
 
 The meeting point tool, born here as the "location" page, now has its own repository
 (`NicolasGresset/rendez-vous`, cloned in `~/repos/rendez-vous`, with its own CLAUDE.md, notes and
-next steps: home server, better algorithm) and Vercel project, at `rendez-vous.gresset-bourgeois.fr`.
+next steps: home server, better algorithm) and Vercel project, at `onsevoitou.fr` since 2026-12-15, under the name "On se voit où ?".
 The history of its files stays here, deleted in one commit. What remains of it in this site:
 `projects.html` (a paragraph and links), the `redirects` of `vercel.json` (`/rendez-vous`,
 `/location`, with or without `.html`); `legal.html` does not mention it (the user's choice). Tool work goes to its own
